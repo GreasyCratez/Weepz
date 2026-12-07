@@ -119,7 +119,7 @@ private:
         prog("Bent: Cold Crystal", { { kBend, 1 }, { kBXtal, 55 }, { kBLeak, 25 }, { kDepth, 50 }, { kSorrow, 40 } });
         prog("Bent: Howling Mask", { { kBend, 1 }, { kBRegen, 55 }, { kBSquare, 40 }, { kRate, 0.4f }, { kMix, 60 } });
         prog("Bent: Starved Tears", { { kBend, 1 }, { kBStarve, 60 }, { kBFinger, 50 }, { kBWiring, 1 }, { kSorrow, 70 } });
-        prog("Bent: Hollow Vibrato", { { kBend, 1 }, { kBPatch, 1 }, { kRate, 4.5f }, { kDepth, 35 }, { kSorrow, 10 }, { kWobble, 15 } });
+        prog("Bent: Hollow Vibrato", { { kBend, 1 }, { kBPatch, 1 }, { kRate, 4.5f }, { kDepth, 35 }, { kSorrow, 10 }, { kWobble, 15 }, { kLevel, 2 } });
     }
 
     std::unique_ptr<wep::Engine> engine_;
