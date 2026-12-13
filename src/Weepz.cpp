@@ -12,6 +12,7 @@
 // Inspired by Freakshow Industries' Mouth of Sorrow.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "weep_engine.h"
 #include "weep_params.h"
 
@@ -86,7 +87,7 @@ private:
         i.name = "Weepz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('W', 'e', 'e', 'p');   // == "uid" in plugin.json
-        i.version = 2000;
+        i.version = 3020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -127,4 +128,4 @@ private:
     double fs_ = 0.0;
 };
 
-MPC_PLUGIN_ENTRY(Weepz)
+GC_PLUGIN_ENTRY(Weepz)

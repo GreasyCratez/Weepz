@@ -166,6 +166,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.3.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.1** (2026-12-06): Level-matched: switching it on no longer jumps in volume against the dry signal (Bent: Hollow Vibrato Level +2 dB).
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter
   (appended last) re-patches the signal path while Bend is on. Bend Off is bit-identical to the stock effect.
