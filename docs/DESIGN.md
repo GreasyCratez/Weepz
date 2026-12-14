@@ -9,7 +9,8 @@ code or art. Names, skin and program names use none of their names.
 | `src/weep_params.h` | Parameter order (17, frozen once released). |
 | `src/Weepz.cpp` | Parameters, programs, plugin glue. |
 | `tests/dsp_test.cpp`, `tests/program_test.cpp` | Engine measurements; every program through the real plugin class. |
-| `tools/make_skin.py`, `bent_spec.py`, `bent_board.py` | Skin from code; the BENT board (bent_board.py = family master). |
+| `tools/make_skin.py`, `face_geom.py`, `face_paint.py`, `render_pedal.py`, `tools/chassis/` | The 3D PEDAL skin (0.4.0): geometry, print, Blender bake, checked-in plate and anchors; the live parts and the control deck. |
+| `tools/fs_bent.py`, `fs_lab.py`, `fs_art.py` | The BENT page (the mod bay) and the Q-Link map; the shared Freakshow kit. |
 
 Engine notes: per-voice base delay 7 to 15.5 ms; LFO = phasor through a parabolic sine; wobble = held random target,
 one-pole smoothed (0.1 s); sorrow = asymmetric slow sag (long rise, 22 % recovery, 1.2 Hz smoothing) up to 30 ms plus
